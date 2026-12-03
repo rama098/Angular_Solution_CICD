@@ -15,7 +15,6 @@ jobs:
         with:
           node-version: 22
           cache: npm
-       - run: npm ci
-      - run: npx ng test --no-watch     # the command that worked locally
+      - run: npm ci
+      - run: npx ng test --no-watch
       - run: npm run build
-

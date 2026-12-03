@@ -16,5 +16,5 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      - run: npx ng test --no-watch
+      - run: npx ng test --no-watch --browsers=ChromeHeadless
       - run: npm run build
